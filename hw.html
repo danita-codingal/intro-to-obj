@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Summing Arguments and Trigonometric Degrees</title>
+</head>
+<body>
+    <h2 style="color: blue; font-family: Arial, sans-serif;">SUMMING ARGUMENTS</h2>
+    <p style="color: aqua; font-family: Impact, Haettenschweiler, 'Arial Narrow Bold', sans-serif; font-size: larger;" >this project, you will be doing sum of arguments by creating functions and will be printing the values of trigonometric degrees</p>
+    <script>
+        function sumOfArguments(){
+            var sum=0;
+            for(var i=0; i<arguments.length; i++){
+                sum+=arguments[i];
+            }
+            return sum;
+        }
+        document.write("The sum of arguments is: " + sumOfArguments(1, 2, 3, 4, 5) + "<br>");
+
+        function printTrigonometricDegrees(){
+            for(var i=0; i<=360; i+=30){
+                var radians = i * (Math.PI / 180);
+                var sineValue = Math.sin(radians).toFixed(2);
+                var cosineValue = Math.cos(radians).toFixed(2);
+                document.write("Angle: " + i + " degrees - Sine: " + sineValue + ", Cosine: " + cosineValue + "<br>");
+            }
+        }
+        printTrigonometricDegrees();
+    </script>
+</body>
+</html>
